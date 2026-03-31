@@ -4,6 +4,8 @@ MyQueue 是一个面向 Linux 计算节点的用户态任务队列系统，目�
 
 当前仓库的实现重点是 central/worker 集群模式：管理节点运行 central，计算节点运行 worker，用户通过统一的 `myqueue` CLI 提交任务、查看状态、读取日志、控制服务。
 
+> 说明：本项目当前仓库版本使用 OpenAI Codex 协助构建、整理文档并完成仓库初始化。
+
 ## 项目定位
 
 - 面向 Linux GPU/CPU 节点的轻量任务队列，而不是通用 HPC 调度器替代品
